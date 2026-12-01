@@ -7,4 +7,4 @@ KrakenD has traditionally offered its telemetry integration through this OpenCen
 
 Due to a change in the industry, the original authors no longer maintain the OpenCensus integration, and all efforts are focused on OpenTelemetry.
 
-See [krakend-otel](https://github.com/krakend/krakend-otel)
+See [krakend-otel](https://github.com/krakend/krakend-otel) and the [OpenTelemetry documentation](https://www.krakend.io/docs/telemetry/opentelemetry/).
